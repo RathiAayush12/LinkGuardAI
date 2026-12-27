@@ -1,0 +1,466 @@
+{
+ "features": [
+  "amount",
+  "hour",
+  "weekday",
+  "ch_android",
+  "ch_ios",
+  "ch_web",
+  "age",
+  "device_apps",
+  "device_people",
+  "device_n_sim",
+  "device_n_account",
+  "sim_apps",
+  "sim_people",
+  "sim_n_device",
+  "sim_n_account",
+  "account_apps",
+  "account_people",
+  "account_n_device",
+  "account_n_sim",
+  "linked_relations",
+  "shared_total",
+  "sim_rotation",
+  "device_rotation",
+  "account_rotation",
+  "new_sim_old_device",
+  "new_device_old_account",
+  "device_1h",
+  "device_24h",
+  "device_7d",
+  "device_30d",
+  "device_gap",
+  "device_mean_gap",
+  "device_active_days",
+  "device_span",
+  "device_burstiness",
+  "device_concentration",
+  "device_acceleration",
+  "sim_1h",
+  "sim_24h",
+  "sim_7d",
+  "sim_30d",
+  "sim_gap",
+  "sim_mean_gap",
+  "sim_active_days",
+  "sim_span",
+  "sim_burstiness",
+  "sim_concentration",
+  "sim_acceleration",
+  "account_1h",
+  "account_24h",
+  "account_7d",
+  "account_30d",
+  "account_gap",
+  "account_mean_gap",
+  "account_active_days",
+  "account_span",
+  "account_burstiness",
+  "account_concentration",
+  "account_acceleration",
+  "component_1h",
+  "component_24h",
+  "component_7d",
+  "component_span",
+  "component_burstiness",
+  "device_name_sim",
+  "device_same_person",
+  "device_near_dup",
+  "device_same_surname",
+  "device_same_pin",
+  "device_same_ifsc",
+  "device_same_channel",
+  "device_amount_gap",
+  "sim_name_sim",
+  "sim_same_person",
+  "sim_near_dup",
+  "sim_same_surname",
+  "sim_same_pin",
+  "sim_same_ifsc",
+  "sim_same_channel",
+  "sim_amount_gap",
+  "account_name_sim",
+  "account_same_person",
+  "account_near_dup",
+  "account_same_surname",
+  "account_same_pin",
+  "account_same_ifsc",
+  "account_same_channel",
+  "account_amount_gap",
+  "component_apps",
+  "component_entities",
+  "component_density",
+  "hop1",
+  "hop2",
+  "hop3plus",
+  "component_people",
+  "component_pins",
+  "component_surname",
+  "component_relations",
+  "component_near_dup",
+  "degree_centrality",
+  "betweenness",
+  "pagerank",
+  "bridge_entity",
+  "k_core",
+  "community_apps",
+  "community_density",
+  "community_entities"
+ ],
+ "cluster_features": [
+  "apps",
+  "people_ratio",
+  "device_ratio",
+  "sim_ratio",
+  "account_ratio",
+  "top_device",
+  "top_sim",
+  "top_account",
+  "relations",
+  "density",
+  "k_core",
+  "bridge",
+  "span_days",
+  "peak_24h",
+  "peak_7d",
+  "burstiness",
+  "pin_ratio",
+  "top_district",
+  "top_surname",
+  "near_dup",
+  "top_amount",
+  "top_channel",
+  "p_mean",
+  "p_median",
+  "p_max",
+  "p_late"
+ ],
+ "cut_features": [
+  "whole_apps",
+  "whole_people_ratio",
+  "whole_device_ratio",
+  "whole_sim_ratio",
+  "whole_account_ratio",
+  "whole_top_device",
+  "whole_top_sim",
+  "whole_top_account",
+  "whole_relations",
+  "whole_density",
+  "whole_k_core",
+  "whole_bridge",
+  "whole_span_days",
+  "whole_peak_24h",
+  "whole_peak_7d",
+  "whole_burstiness",
+  "whole_pin_ratio",
+  "whole_top_district",
+  "whole_top_surname",
+  "whole_near_dup",
+  "whole_top_amount",
+  "whole_top_channel",
+  "diff_apps",
+  "diff_people_ratio",
+  "diff_device_ratio",
+  "diff_sim_ratio",
+  "diff_account_ratio",
+  "diff_top_device",
+  "diff_top_sim",
+  "diff_top_account",
+  "diff_relations",
+  "diff_density",
+  "diff_k_core",
+  "diff_bridge",
+  "diff_span_days",
+  "diff_peak_24h",
+  "diff_peak_7d",
+  "diff_burstiness",
+  "diff_pin_ratio",
+  "diff_top_district",
+  "diff_top_surname",
+  "diff_near_dup",
+  "diff_top_amount",
+  "diff_top_channel",
+  "balance",
+  "time_overlap",
+  "time_apart",
+  "link_gap",
+  "shared_districts",
+  "cross_near_dup"
+ ],
+ "app_model": {
+  "kind": "xgboost",
+  "file": "app_model.ubj"
+ },
+ "app_params": {
+  "depth": 5,
+  "rounds": 500
+ },
+ "score_model": {
+  "kind": "logistic",
+  "file": "score_model.json"
+ },
+ "ring_model": {
+  "kind": "logistic",
+  "file": "ring_model.json"
+ },
+ "score_kind": "calibrated",
+ "cut_model": {
+  "kind": "xgboost",
+  "file": "cut_model.ubj"
+ },
+ "ring_mode": "cuts",
+ "cut_threshold": 0.5,
+ "ring_threshold": 0.5,
+ "flag_threshold": 0.0274,
+ "training_families": [
+  "shared_account",
+  "device_reuse",
+  "sim_rotation"
+ ],
+ "selection": {
+  "application": [
+   {
+    "model": "logistic",
+    "params": {
+     "C": 0.003
+    },
+    "val_recall": 0.9235
+   },
+   {
+    "model": "logistic",
+    "params": {
+     "C": 0.03
+    },
+    "val_recall": 0.9256
+   },
+   {
+    "model": "logistic",
+    "params": {
+     "C": 0.3
+    },
+    "val_recall": 0.926
+   },
+   {
+    "model": "random_forest",
+    "params": {
+     "depth": 8,
+     "leaf": 10
+    },
+    "val_recall": 0.9251
+   },
+   {
+    "model": "random_forest",
+    "params": {
+     "depth": 14,
+     "leaf": 4
+    },
+    "val_recall": 0.9284
+   },
+   {
+    "model": "xgboost",
+    "params": {
+     "depth": 3,
+     "rounds": 200
+    },
+    "val_recall": 0.93
+   },
+   {
+    "model": "xgboost",
+    "params": {
+     "depth": 3,
+     "rounds": 500
+    },
+    "val_recall": 0.9316
+   },
+   {
+    "model": "xgboost",
+    "params": {
+     "depth": 5,
+     "rounds": 200
+    },
+    "val_recall": 0.9311
+   },
+   {
+    "model": "xgboost",
+    "params": {
+     "depth": 5,
+     "rounds": 500
+    },
+    "val_recall": 0.9316
+   }
+  ],
+  "score": {
+   "calibrated": 0.9316,
+   "hybrid": 0.9307
+  },
+  "cuts": {
+   "cuts": 1642,
+   "separating": 238
+  },
+  "ring": [
+   {
+    "model": "logistic",
+    "mode": "components",
+    "cut_threshold": 1.0,
+    "threshold": 0.5,
+    "plateau": 18,
+    "ring_precision": 0.9583,
+    "ring_recall": 0.8866
+   },
+   {
+    "model": "xgboost",
+    "mode": "components",
+    "cut_threshold": 1.0,
+    "threshold": 0.4,
+    "plateau": 14,
+    "ring_precision": 0.9583,
+    "ring_recall": 0.8866
+   },
+   {
+    "model": "random_forest",
+    "mode": "components",
+    "cut_threshold": 1.0,
+    "threshold": 0.45,
+    "plateau": 16,
+    "ring_precision": 0.9583,
+    "ring_recall": 0.8866
+   },
+   {
+    "model": "logistic",
+    "mode": "louvain",
+    "cut_threshold": 1.0,
+    "threshold": 0.9,
+    "plateau": 1,
+    "ring_precision": 0.1894,
+    "ring_recall": 0.0894
+   },
+   {
+    "model": "xgboost",
+    "mode": "louvain",
+    "cut_threshold": 1.0,
+    "threshold": 0.7,
+    "plateau": 1,
+    "ring_precision": 0.3667,
+    "ring_recall": 0.0678
+   },
+   {
+    "model": "random_forest",
+    "mode": "louvain",
+    "cut_threshold": 1.0,
+    "threshold": 0.6,
+    "plateau": 1,
+    "ring_precision": 0.25,
+    "ring_recall": 0.0782
+   },
+   {
+    "model": "logistic",
+    "mode": "cuts",
+    "cut_threshold": 0.5,
+    "threshold": 0.5,
+    "plateau": 19,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "xgboost",
+    "mode": "cuts",
+    "cut_threshold": 0.5,
+    "threshold": 0.35,
+    "plateau": 12,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "random_forest",
+    "mode": "cuts",
+    "cut_threshold": 0.5,
+    "threshold": 0.45,
+    "plateau": 17,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "logistic",
+    "mode": "cuts",
+    "cut_threshold": 0.3,
+    "threshold": 0.5,
+    "plateau": 19,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "xgboost",
+    "mode": "cuts",
+    "cut_threshold": 0.3,
+    "threshold": 0.35,
+    "plateau": 12,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "random_forest",
+    "mode": "cuts",
+    "cut_threshold": 0.3,
+    "threshold": 0.45,
+    "plateau": 17,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "logistic",
+    "mode": "cuts",
+    "cut_threshold": 0.7,
+    "threshold": 0.5,
+    "plateau": 19,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "xgboost",
+    "mode": "cuts",
+    "cut_threshold": 0.7,
+    "threshold": 0.45,
+    "plateau": 17,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "random_forest",
+    "mode": "cuts",
+    "cut_threshold": 0.7,
+    "threshold": 0.45,
+    "plateau": 17,
+    "ring_precision": 1.0,
+    "ring_recall": 0.9375
+   },
+   {
+    "model": "logistic",
+    "mode": "cuts",
+    "cut_threshold": 0.9,
+    "threshold": 0.5,
+    "plateau": 19,
+    "ring_precision": 0.9815,
+    "ring_recall": 0.9144
+   },
+   {
+    "model": "xgboost",
+    "mode": "cuts",
+    "cut_threshold": 0.9,
+    "threshold": 0.4,
+    "plateau": 14,
+    "ring_precision": 0.9815,
+    "ring_recall": 0.9144
+   },
+   {
+    "model": "random_forest",
+    "mode": "cuts",
+    "cut_threshold": 0.9,
+    "threshold": 0.45,
+    "plateau": 17,
+    "ring_precision": 0.9815,
+    "ring_recall": 0.9144
+   }
+  ]
+ }
+}

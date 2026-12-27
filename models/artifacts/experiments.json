@@ -1,0 +1,330 @@
+{
+ "final_test_set": {
+  "score": 98.0,
+  "recall_at_2pct_fpr": 0.96,
+  "ring_precision": 1.0,
+  "ring_recall": 1.0,
+  "fpr": 0.02,
+  "threshold": 0.0304,
+  "predicted_rings": 10,
+  "true_rings": 10,
+  "matched_rings": 10,
+  "frozen": {
+   "threshold": 0.0274,
+   "recall": 0.96,
+   "fpr": 0.022365591397849462,
+   "precision": 0.7636363636363637,
+   "f1": 0.850632911392405
+  },
+  "pr_auc": 0.9673,
+  "seconds": 12.2,
+  "peak_mb": 353
+ },
+ "fresh_test": {
+  "score": 95.4371,
+  "recall_at_2pct_fpr": 0.9395,
+  "ring_precision": 0.963,
+  "ring_recall": 0.9756,
+  "pr_auc": 0.9526,
+  "precision": 0.7441,
+  "recall": 0.9407,
+  "f1": 0.8275,
+  "fpr": 0.0231,
+  "score_sd": 2.38,
+  "datasets": 6,
+  "per_dataset_score": [
+   97.08,
+   96.35,
+   92.86,
+   96.68,
+   98.11,
+   91.54
+  ],
+  "application_recall_by_family": {
+   "burst": 0.9342,
+   "device_reuse": 0.9441,
+   "shared_account": 0.9443,
+   "sim_rotation": 0.9269
+  },
+  "ring_recall_by_family": {
+   "burst": 1.0,
+   "device_reuse": 0.9524,
+   "shared_account": 1.0,
+   "sim_rotation": 0.9474
+  },
+  "rings": {
+   "burst": 17,
+   "device_reuse": 21,
+   "shared_account": 23,
+   "sim_rotation": 19
+  },
+  "ring_members": 2075,
+  "missed_by_cause": {
+   "no earlier linked application": 127,
+   "linked but scored low": 1
+  },
+  "false_positives_by_kind": {
+   "single": 359,
+   "agent": 134,
+   "repeat": 21,
+   "family": 18,
+   "bystander": 16,
+   "resale": 9
+  },
+  "members_without_earlier_link": 0.0665,
+  "predicted_rings": 81,
+  "matched_rings": 78,
+  "true_rings": 80
+ },
+ "held_out_bursts": {
+  "score": 83.5679,
+  "recall_at_2pct_fpr": 0.9214,
+  "ring_precision": 0.7857,
+  "ring_recall": 0.7143,
+  "pr_auc": 0.9375,
+  "precision": 0.7413,
+  "recall": 0.922,
+  "f1": 0.8205,
+  "fpr": 0.0247,
+  "score_sd": 11.31,
+  "datasets": 4,
+  "per_dataset_score": [
+   97.32,
+   67.33,
+   90.1,
+   79.53
+  ],
+  "application_recall_by_family": {
+   "burst": 0.9246
+  },
+  "ring_recall_by_family": {
+   "burst": 0.7188
+  },
+  "rings": {
+   "burst": 64
+  },
+  "ring_members": 1446,
+  "missed_by_cause": {
+   "no earlier linked application": 108,
+   "linked but scored low": 1
+  },
+  "false_positives_by_kind": {
+   "single": 242,
+   "agent": 95,
+   "resale": 9,
+   "family": 9,
+   "repeat": 8,
+   "bystander": 6
+  },
+  "members_without_earlier_link": 0.0823,
+  "predicted_rings": 57,
+  "matched_rings": 46,
+  "true_rings": 64
+ },
+ "if_scores_could_see_the_future": {
+  "score": 97.2337,
+  "recall_at_2pct_fpr": 0.9754,
+  "ring_precision": 0.963,
+  "ring_recall": 0.9756,
+  "pr_auc": 0.9747,
+  "precision": 0.7392,
+  "recall": 0.9754,
+  "f1": 0.8363,
+  "fpr": 0.0248,
+  "score_sd": 2.4
+ },
+ "systems": {
+  "1 baseline (starter kit)": {
+   "score": 40.246,
+   "recall_at_2pct_fpr": 0.3256,
+   "ring_precision": 0.0549,
+   "ring_recall": 0.9037,
+   "pr_auc": 0.6904,
+   "precision": 0.2711,
+   "recall": 0.9727,
+   "f1": 0.4189,
+   "fpr": 0.197,
+   "score_sd": 23.95
+  },
+  "2 exact entity matching": {
+   "score": 36.8011,
+   "recall_at_2pct_fpr": 0.2209,
+   "ring_precision": 0.1266,
+   "ring_recall": 0.9037,
+   "pr_auc": 0.4028,
+   "precision": 0.4338,
+   "recall": 0.6471,
+   "f1": 0.5115,
+   "fpr": 0.0644,
+   "score_sd": 9.73
+  },
+  "3 entity-aware ML": {
+   "score": 87.3192,
+   "recall_at_2pct_fpr": 0.8207,
+   "ring_precision": 0.9476,
+   "ring_recall": 0.9037,
+   "pr_auc": 0.8844,
+   "precision": 0.7208,
+   "recall": 0.837,
+   "f1": 0.7725,
+   "fpr": 0.0233,
+   "score_sd": 4.06
+  },
+  "4 + temporal features": {
+   "score": 93.3314,
+   "recall_at_2pct_fpr": 0.929,
+   "ring_precision": 0.9717,
+   "ring_recall": 0.9037,
+   "pr_auc": 0.9429,
+   "precision": 0.7622,
+   "recall": 0.9301,
+   "f1": 0.8341,
+   "fpr": 0.0207,
+   "score_sd": 3.05
+  },
+  "5 + relation and graph features": {
+   "score": 93.8704,
+   "recall_at_2pct_fpr": 0.9395,
+   "ring_precision": 0.9722,
+   "ring_recall": 0.9037,
+   "pr_auc": 0.9526,
+   "precision": 0.7441,
+   "recall": 0.9407,
+   "f1": 0.8275,
+   "fpr": 0.0231,
+   "score_sd": 2.92
+  },
+  "6 full system (+ learned cuts)": {
+   "score": 95.4371,
+   "recall_at_2pct_fpr": 0.9395,
+   "ring_precision": 0.963,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.9526,
+   "precision": 0.7441,
+   "recall": 0.9407,
+   "f1": 0.8275,
+   "fpr": 0.0231,
+   "score_sd": 2.38
+  }
+ },
+ "ablations": {
+  "no device features": {
+   "score": 95.3499,
+   "recall_at_2pct_fpr": 0.9377,
+   "ring_precision": 0.963,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.95,
+   "precision": 0.7476,
+   "recall": 0.9398,
+   "f1": 0.8284,
+   "fpr": 0.0228,
+   "score_sd": 2.48
+  },
+  "no SIM features": {
+   "score": 95.4462,
+   "recall_at_2pct_fpr": 0.9396,
+   "ring_precision": 0.963,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.9521,
+   "precision": 0.7432,
+   "recall": 0.9403,
+   "f1": 0.8272,
+   "fpr": 0.0232,
+   "score_sd": 2.39
+  },
+  "no payout-account features": {
+   "score": 95.4462,
+   "recall_at_2pct_fpr": 0.9396,
+   "ring_precision": 0.963,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.9522,
+   "precision": 0.7528,
+   "recall": 0.9403,
+   "f1": 0.8335,
+   "fpr": 0.022,
+   "score_sd": 2.39
+  },
+  "no temporal features": {
+   "score": 95.0043,
+   "recall_at_2pct_fpr": 0.9308,
+   "ring_precision": 0.963,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.9468,
+   "precision": 0.7369,
+   "recall": 0.9321,
+   "f1": 0.8202,
+   "fpr": 0.0237,
+   "score_sd": 2.38
+  },
+  "no graph centrality": {
+   "score": 95.4583,
+   "recall_at_2pct_fpr": 0.9399,
+   "ring_precision": 0.963,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.9527,
+   "precision": 0.7425,
+   "recall": 0.9402,
+   "f1": 0.8265,
+   "fpr": 0.0233,
+   "score_sd": 2.4
+  },
+  "no community features": {
+   "score": 95.4575,
+   "recall_at_2pct_fpr": 0.9399,
+   "ring_precision": 0.963,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.9516,
+   "precision": 0.7412,
+   "recall": 0.9405,
+   "f1": 0.8259,
+   "fpr": 0.0234,
+   "score_sd": 2.36
+  },
+  "no relation-aware aggregation": {
+   "score": 95.6157,
+   "recall_at_2pct_fpr": 0.9367,
+   "ring_precision": 0.9756,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.9517,
+   "precision": 0.7425,
+   "recall": 0.9394,
+   "f1": 0.8252,
+   "fpr": 0.0235,
+   "score_sd": 1.96
+  },
+  "no component structure": {
+   "score": 95.767,
+   "recall_at_2pct_fpr": 0.9398,
+   "ring_precision": 0.9756,
+   "ring_recall": 0.9756,
+   "pr_auc": 0.9518,
+   "precision": 0.7445,
+   "recall": 0.9398,
+   "f1": 0.8278,
+   "fpr": 0.023,
+   "score_sd": 1.87
+  }
+ },
+ "feature_gain": {
+  "component_surname": 0.2316,
+  "component_entities": 0.1832,
+  "component_people": 0.1079,
+  "component_7d": 0.0887,
+  "component_apps": 0.0528,
+  "pagerank": 0.0439,
+  "device_same_pin": 0.0364,
+  "device_same_channel": 0.026,
+  "component_near_dup": 0.0234,
+  "age": 0.0234,
+  "linked_relations": 0.0207,
+  "hour": 0.0132,
+  "component_relations": 0.0125,
+  "hop2": 0.0118,
+  "amount": 0.0104,
+  "community_entities": 0.0084,
+  "hop3plus": 0.0082,
+  "component_density": 0.008,
+  "bridge_entity": 0.0078,
+  "component_span": 0.0075
+ }
+}
